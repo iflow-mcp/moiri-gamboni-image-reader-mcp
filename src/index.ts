@@ -81,4 +81,4 @@ server.start({
   // },
 });
 
-console.log('Image Reader MCP Server started.'); 
+console.log('Image Reader MCP Server started.');
